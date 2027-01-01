@@ -41,7 +41,7 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version-file: .tool-versions
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version-file: .tool-versions
 
